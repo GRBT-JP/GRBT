@@ -2902,6 +2902,178 @@
       </div>
     </div>
 
+    <!-- PL CARD 02 : BREAKDOWN -->
+    <style>
+      .pl2-wrap { background: var(--black); padding: 56px; margin-bottom: 80px; position: relative; overflow: hidden; }
+      .pl2-wrap::before { content:''; position:absolute; top:0; left:0; right:0; height:1px; background: linear-gradient(to right, var(--c-t), var(--c-b), var(--c-g)); }
+      .pl2-block + .pl2-block { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--gray-2); }
+      .pl2-head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom: 28px; flex-wrap: wrap; }
+      .pl2-title { font-family:'Bebas Neue',sans-serif; font-size: clamp(22px,2.4vw,30px); letter-spacing:2px; }
+      .pl2-note { font-size:11px; color: var(--gray-light); font-family:'Noto Sans JP',sans-serif; font-weight:300; }
+      .pl2-note b { color: var(--c-g); font-weight:500; }
+
+      /* Quarterly */
+      .q-row { display:grid; grid-template-columns: 110px 1fr 1fr 1fr 150px; gap: 16px; align-items:center; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+      .q-row.q-headrow { padding: 0 0 10px; border-bottom: 1px solid var(--gray-2); }
+      .q-headrow span { font-size: 9px; letter-spacing: 3px; color: var(--gray-3); text-transform: uppercase; font-family:'Barlow',sans-serif; }
+      .q-name { font-family:'Bebas Neue',sans-serif; font-size: 20px; letter-spacing: 2px; }
+      .q-name small { display:block; font-family:'Noto Sans JP',sans-serif; font-size:10px; letter-spacing:1px; color: var(--gray-3); }
+      .q-num { font-family:'Bebas Neue',sans-serif; font-size: 18px; letter-spacing: 1px; color: var(--gray-light); text-align:right; }
+      .q-num.q-profit { color: var(--white); }
+      .q-num-label { display:none; }
+      .q-margin { display:flex; flex-direction:column; gap:6px; }
+      .q-margin-val { font-family:'Bebas Neue',sans-serif; font-size: 18px; letter-spacing:1px; text-align:right; color: var(--c-g); }
+      .q-bar { height: 3px; background: var(--gray-2); border-radius: 2px; overflow:hidden; }
+      .q-bar i { display:block; height:100%; width:0; background: linear-gradient(to right, var(--c-g), #a8e039); border-radius:2px; transition: width 1.2s cubic-bezier(0.16,1,0.3,1); }
+
+      /* Monthly chart */
+      .m-chart { display:grid; grid-template-columns: repeat(10, 1fr); gap: 10px; align-items:end; height: 220px; border-bottom: 1px solid var(--gray-2); }
+      .m-col { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; position:relative; }
+      .m-val { font-family:'Bebas Neue',sans-serif; font-size: 12px; letter-spacing:1px; color: var(--gray-3); margin-bottom: 6px; opacity:0; transition: opacity .4s ease .9s; white-space:nowrap; }
+      .m-bar { width: 100%; max-width: 44px; height: 0; background: linear-gradient(to top, rgba(91,168,255,0.25), rgba(91,168,255,0.85)); transition: height 1.2s cubic-bezier(0.16,1,0.3,1); }
+      .m-col.peak .m-bar { background: linear-gradient(to top, rgba(57,224,122,0.3), var(--c-g)); }
+      .m-col.peak .m-val { color: var(--c-g); }
+      .m-chart.in .m-val { opacity: 1; }
+      .m-labels { display:grid; grid-template-columns: repeat(10, 1fr); gap:10px; margin-top: 10px; }
+      .m-labels span { text-align:center; font-size: 10px; letter-spacing: 1px; color: var(--gray-3); font-family:'Barlow',sans-serif; }
+
+      /* Business mix */
+      .biz-stack { display:flex; height: 14px; gap: 2px; margin-bottom: 28px; }
+      .biz-stack i { display:block; height:100%; width:0; transition: width 1.2s cubic-bezier(0.16,1,0.3,1); }
+      .biz-list { display:grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
+      .biz-item { background: var(--gray-1); padding: 20px 18px; border-top: 2px solid var(--bc); }
+      .biz-pct { font-family:'Bebas Neue',sans-serif; font-size: 32px; letter-spacing: 1px; line-height:1; color: var(--bc); }
+      .biz-pct span { font-size: 14px; margin-left: 2px; }
+      .biz-name { font-size: 11px; color: var(--white); margin: 10px 0 4px; font-family:'Noto Sans JP',sans-serif; font-weight:400; line-height:1.5; }
+      .biz-amt { font-family:'Bebas Neue',sans-serif; font-size: 15px; letter-spacing:1px; color: var(--gray-light); }
+
+      @media (max-width: 768px) {
+        .pl2-wrap { padding: 32px 20px; }
+        .q-row { grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+        .q-row.q-headrow { display:none; }
+        .q-name { grid-column: 1 / -1; }
+        .q-num { text-align:left; }
+        .q-num-label { display:block; font-family:'Barlow',sans-serif; font-size:9px; letter-spacing:2px; color: var(--gray-3); }
+        .q-margin { grid-column: 1 / -1; }
+        .q-margin-val { text-align:left; }
+        .m-chart { gap: 4px; height: 180px; }
+        .m-labels { gap: 4px; }
+        .m-val { font-size: 9px; writing-mode: vertical-rl; transform: rotate(180deg); letter-spacing: 0; }
+        .biz-list { grid-template-columns: 1fr 1fr; }
+        .biz-item:last-child { grid-column: 1 / -1; }
+      }
+    </style>
+
+    <div class="pl2-wrap reveal" id="pl2">
+      <div class="pl-period">内訳 ／ 2026年1月〜10月</div>
+
+      <!-- 四半期別 -->
+      <div class="pl2-block">
+        <div class="pl2-head">
+          <h3 class="pl2-title">Quarterly — 四半期別収支</h3>
+          <p class="pl2-note">利益率は Q1 30.1% → 10月 <b>78.1%</b> へ</p>
+        </div>
+        <div class="q-row q-headrow">
+          <span>Quarter</span><span style="text-align:right">収入</span><span style="text-align:right">支出</span><span style="text-align:right">営業利益</span><span style="text-align:right">利益率</span>
+        </div>
+        <div class="q-row">
+          <div class="q-name">Q1<small>1〜3月</small></div>
+          <div class="q-num"><span class="q-num-label">収入</span>¥947,541</div>
+          <div class="q-num"><span class="q-num-label">支出</span>¥662,688</div>
+          <div class="q-num q-profit"><span class="q-num-label">営業利益</span>¥284,853</div>
+          <div class="q-margin"><div class="q-margin-val">30.1%</div><div class="q-bar"><i data-w="30.1"></i></div></div>
+        </div>
+        <div class="q-row">
+          <div class="q-name">Q2<small>4〜6月</small></div>
+          <div class="q-num"><span class="q-num-label">収入</span>¥1,263,389</div>
+          <div class="q-num"><span class="q-num-label">支出</span>¥706,868</div>
+          <div class="q-num q-profit"><span class="q-num-label">営業利益</span>¥556,521</div>
+          <div class="q-margin"><div class="q-margin-val">44.0%</div><div class="q-bar"><i data-w="44.0"></i></div></div>
+        </div>
+        <div class="q-row">
+          <div class="q-name">Q3<small>7〜9月</small></div>
+          <div class="q-num"><span class="q-num-label">収入</span>¥1,579,238</div>
+          <div class="q-num"><span class="q-num-label">支出</span>¥762,093</div>
+          <div class="q-num q-profit"><span class="q-num-label">営業利益</span>¥817,145</div>
+          <div class="q-margin"><div class="q-margin-val">51.7%</div><div class="q-bar"><i data-w="51.7"></i></div></div>
+        </div>
+        <div class="q-row">
+          <div class="q-name">Q4<small>10月のみ</small></div>
+          <div class="q-num"><span class="q-num-label">収入</span>¥721,937</div>
+          <div class="q-num"><span class="q-num-label">支出</span>¥157,943</div>
+          <div class="q-num q-profit"><span class="q-num-label">営業利益</span>¥563,994</div>
+          <div class="q-margin"><div class="q-margin-val">78.1%</div><div class="q-bar"><i data-w="78.1"></i></div></div>
+        </div>
+      </div>
+
+      <!-- 月別実績売上 -->
+      <div class="pl2-block">
+        <div class="pl2-head">
+          <h3 class="pl2-title">Monthly — 月別実績売上</h3>
+          <p class="pl2-note">1月比で約 <b>2.8倍</b>（10月 ¥722,888）</p>
+        </div>
+        <div class="m-chart" id="m-chart">
+          <div class="m-col"><span class="m-val">26.0万</span><div class="m-bar" data-v="260270"></div></div>
+          <div class="m-col"><span class="m-val">33.1万</span><div class="m-bar" data-v="331163"></div></div>
+          <div class="m-col"><span class="m-val">35.3万</span><div class="m-bar" data-v="352682"></div></div>
+          <div class="m-col"><span class="m-val">41.9万</span><div class="m-bar" data-v="418583"></div></div>
+          <div class="m-col"><span class="m-val">38.8万</span><div class="m-bar" data-v="387576"></div></div>
+          <div class="m-col"><span class="m-val">47.7万</span><div class="m-bar" data-v="476931"></div></div>
+          <div class="m-col"><span class="m-val">42.7万</span><div class="m-bar" data-v="426872"></div></div>
+          <div class="m-col"><span class="m-val">64.7万</span><div class="m-bar" data-v="647197"></div></div>
+          <div class="m-col"><span class="m-val">48.8万</span><div class="m-bar" data-v="487943"></div></div>
+          <div class="m-col peak"><span class="m-val">72.3万</span><div class="m-bar" data-v="722888"></div></div>
+        </div>
+        <div class="m-labels">
+          <span>1月</span><span>2月</span><span>3月</span><span>4月</span><span>5月</span><span>6月</span><span>7月</span><span>8月</span><span>9月</span><span>10月</span>
+        </div>
+      </div>
+
+      <!-- 事業別売上 -->
+      <div class="pl2-block">
+        <div class="pl2-head">
+          <h3 class="pl2-title">Business Mix — 事業別売上</h3>
+          <p class="pl2-note">5事業合計 ¥4,512,105</p>
+        </div>
+        <div class="biz-stack">
+          <i data-w="40" style="background:var(--c-g)"></i>
+          <i data-w="25" style="background:var(--c-r)"></i>
+          <i data-w="10" style="background:var(--c-b)"></i>
+          <i data-w="20" style="background:var(--c-t)"></i>
+          <i data-w="5"  style="background:#e0b84a"></i>
+        </div>
+        <div class="biz-list">
+          <div class="biz-item" style="--bc:var(--c-g)"><div class="biz-pct">40<span>%</span></div><p class="biz-name">メディア運営</p><div class="biz-amt">¥1,804,841</div></div>
+          <div class="biz-item" style="--bc:var(--c-r)"><div class="biz-pct">25<span>%</span></div><p class="biz-name">動画編集・制作</p><div class="biz-amt">¥1,128,028</div></div>
+          <div class="biz-item" style="--bc:var(--c-b)"><div class="biz-pct">10<span>%</span></div><p class="biz-name">編集者向けコンサル</p><div class="biz-amt">¥451,210</div></div>
+          <div class="biz-item" style="--bc:var(--c-t)"><div class="biz-pct">20<span>%</span></div><p class="biz-name">YouTube・SNS運用代行</p><div class="biz-amt">¥902,421</div></div>
+          <div class="biz-item" style="--bc:#e0b84a"><div class="biz-pct">5<span>%</span></div><p class="biz-name">投資・資産運用 情報発信</p><div class="biz-amt">¥225,605</div></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function(){
+        const wrap = document.getElementById('pl2');
+        if (!wrap) return;
+        const obs = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (!e.isIntersecting) return;
+            setTimeout(() => {
+              wrap.querySelectorAll('.q-bar i, .biz-stack i').forEach((el, i) => {
+                setTimeout(() => { el.style.width = el.dataset.w + '%'; }, i * 80);
+              });
+              const bars = wrap.querySelectorAll('.m-bar');
+              const max = Math.max(...[...bars].map(b => +b.dataset.v));
+              bars.forEach((b, i) => setTimeout(() => { b.style.height = (b.dataset.v / max * 88) + '%'; }, i * 70));
+              document.getElementById('m-chart').classList.add('in');
+            }, 300);
+            obs.unobserve(e.target);
+          });
+        }, { threshold: 0.15 });
+        obs.observe(wrap);
+      })();
+    </script>
+
     <!-- STORY TIMELINE -->
     <div class="story-wrap">
       <div class="story-header reveal">
@@ -3232,8 +3404,8 @@
           const marginNum = document.getElementById('margin-num');
           if (fill) {
             setTimeout(() => {
-              // 営業利益率 = 営業利益 1,969,283 ÷ 売上高 4,085,155 = 48.2%
-              const MARGIN = 48.2;
+              // 営業利益率 = 営業利益 2,222,513 ÷ 売上高 4,512,105 ≒ 49.2%
+              const MARGIN = 49.2;
               fill.style.width = MARGIN + '%';
               let m = 0;
               const mt = setInterval(() => {
