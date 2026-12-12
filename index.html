@@ -2325,8 +2325,9 @@
         <li><a href="#policy"     onclick="closeMenu()"><span class="sm-num">05</span>事業方針</a></li>
         <li><a href="#about"      onclick="closeMenu()"><span class="sm-num">06</span>About</a></li>
         <li><a href="#results"    onclick="closeMenu()"><span class="sm-num">07</span>実績</a></li>
-        <li><a href="#collection" onclick="closeMenu()"><span class="sm-num">08</span>Collection</a></li>
-        <li><a href="#contact"    onclick="closeMenu()"><span class="sm-num">09</span>Contact</a></li>
+        <li><a href="#report"     onclick="closeMenu()"><span class="sm-num">08</span>収支レポート</a></li>
+        <li><a href="#collection" onclick="closeMenu()"><span class="sm-num">09</span>Collection</a></li>
+        <li><a href="#contact"    onclick="closeMenu()"><span class="sm-num">10</span>Contact</a></li>
       </ul>
       <div class="side-menu-footer">
         <a href="https://www.instagram.com/_04.124" target="_blank" class="side-sns">
@@ -2860,29 +2861,29 @@
 
     <!-- PL CARD -->
     <div class="pl-wrap reveal">
-      <div class="pl-period">損益計算書 ／ 2026年1月〜10月</div>
+      <div class="pl-period">損益計算書 ／ 2026年1月〜11月</div>
       <div class="pl-grid">
         <div class="pl-main">
           <div class="pl-row pl-revenue">
             <span class="pl-label">売上高</span>
-            <span class="pl-value" data-value="4512105">¥0</span>
+            <span class="pl-value" data-value="4971587">¥0</span>
           </div>
           <div class="pl-divider-line"></div>
           <div class="pl-row pl-cost">
             <span class="pl-label">経費合計</span>
-            <span class="pl-value pl-cost-val" data-value="2289592">¥0</span>
+            <span class="pl-value pl-cost-val" data-value="2468152">¥0</span>
           </div>
           <div class="pl-divider-line"></div>
           <div class="pl-row pl-profit-row">
             <span class="pl-label">営業利益</span>
-            <span class="pl-value pl-profit-val" data-value="2222513">¥0</span>
+            <span class="pl-value pl-profit-val" data-value="2503435">¥0</span>
           </div>
         </div>
 
         <div class="pl-metrics">
           <div class="pl-metric-card">
             <div class="pl-metric-label">営業利益率</div>
-            <div class="pl-metric-num" id="margin-num">49.2<span>%</span></div>
+            <div class="pl-metric-num" id="margin-num">50.4<span>%</span></div>
             <div class="pl-margin-bar">
               <div class="pl-margin-fill" id="margin-fill"></div>
               <div class="pl-margin-target">目標 50%</div>
@@ -2927,14 +2928,14 @@
       .q-bar i { display:block; height:100%; width:0; background: linear-gradient(to right, var(--c-g), #a8e039); border-radius:2px; transition: width 1.2s cubic-bezier(0.16,1,0.3,1); }
 
       /* Monthly chart */
-      .m-chart { display:grid; grid-template-columns: repeat(10, 1fr); gap: 10px; align-items:end; height: 220px; border-bottom: 1px solid var(--gray-2); }
+      .m-chart { display:grid; grid-template-columns: repeat(11, 1fr); gap: 10px; align-items:end; height: 220px; border-bottom: 1px solid var(--gray-2); }
       .m-col { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; position:relative; }
       .m-val { font-family:'Bebas Neue',sans-serif; font-size: 12px; letter-spacing:1px; color: var(--gray-3); margin-bottom: 6px; opacity:0; transition: opacity .4s ease .9s; white-space:nowrap; }
       .m-bar { width: 100%; max-width: 44px; height: 0; background: linear-gradient(to top, rgba(91,168,255,0.25), rgba(91,168,255,0.85)); transition: height 1.2s cubic-bezier(0.16,1,0.3,1); }
       .m-col.peak .m-bar { background: linear-gradient(to top, rgba(57,224,122,0.3), var(--c-g)); }
       .m-col.peak .m-val { color: var(--c-g); }
       .m-chart.in .m-val { opacity: 1; }
-      .m-labels { display:grid; grid-template-columns: repeat(10, 1fr); gap:10px; margin-top: 10px; }
+      .m-labels { display:grid; grid-template-columns: repeat(11, 1fr); gap:10px; margin-top: 10px; }
       .m-labels span { text-align:center; font-size: 10px; letter-spacing: 1px; color: var(--gray-3); font-family:'Barlow',sans-serif; }
 
       /* Business mix */
@@ -2965,13 +2966,13 @@
     </style>
 
     <div class="pl2-wrap reveal" id="pl2">
-      <div class="pl-period">内訳 ／ 2026年1月〜10月</div>
+      <div class="pl-period">内訳 ／ 2026年1月〜11月</div>
 
       <!-- 四半期別 -->
       <div class="pl2-block">
         <div class="pl2-head">
           <h3 class="pl2-title">Quarterly — 四半期別収支</h3>
-          <p class="pl2-note">利益率は Q1 30.1% → 10月 <b>78.1%</b> へ</p>
+          <p class="pl2-note">利益率は Q1 30.1% → Q4 <b>71.5%</b> へ</p>
         </div>
         <div class="q-row q-headrow">
           <span>Quarter</span><span style="text-align:right">収入</span><span style="text-align:right">支出</span><span style="text-align:right">営業利益</span><span style="text-align:right">利益率</span>
@@ -2998,11 +2999,11 @@
           <div class="q-margin"><div class="q-margin-val">51.7%</div><div class="q-bar"><i data-w="51.7"></i></div></div>
         </div>
         <div class="q-row">
-          <div class="q-name">Q4<small>10月のみ</small></div>
-          <div class="q-num"><span class="q-num-label">収入</span>¥721,937</div>
-          <div class="q-num"><span class="q-num-label">支出</span>¥157,943</div>
-          <div class="q-num q-profit"><span class="q-num-label">営業利益</span>¥563,994</div>
-          <div class="q-margin"><div class="q-margin-val">78.1%</div><div class="q-bar"><i data-w="78.1"></i></div></div>
+          <div class="q-name">Q4<small>10〜11月</small></div>
+          <div class="q-num"><span class="q-num-label">収入</span>¥1,181,419</div>
+          <div class="q-num"><span class="q-num-label">支出</span>¥336,503</div>
+          <div class="q-num q-profit"><span class="q-num-label">営業利益</span>¥844,916</div>
+          <div class="q-margin"><div class="q-margin-val">71.5%</div><div class="q-bar"><i data-w="71.5"></i></div></div>
         </div>
       </div>
 
@@ -3023,9 +3024,10 @@
           <div class="m-col"><span class="m-val">64.7万</span><div class="m-bar" data-v="647197"></div></div>
           <div class="m-col"><span class="m-val">48.8万</span><div class="m-bar" data-v="487943"></div></div>
           <div class="m-col peak"><span class="m-val">72.3万</span><div class="m-bar" data-v="722888"></div></div>
+          <div class="m-col"><span class="m-val">45.9万</span><div class="m-bar" data-v="459482"></div></div>
         </div>
         <div class="m-labels">
-          <span>1月</span><span>2月</span><span>3月</span><span>4月</span><span>5月</span><span>6月</span><span>7月</span><span>8月</span><span>9月</span><span>10月</span>
+          <span>1月</span><span>2月</span><span>3月</span><span>4月</span><span>5月</span><span>6月</span><span>7月</span><span>8月</span><span>9月</span><span>10月</span><span>11月</span>
         </div>
       </div>
 
@@ -3033,7 +3035,7 @@
       <div class="pl2-block">
         <div class="pl2-head">
           <h3 class="pl2-title">Business Mix — 事業別売上</h3>
-          <p class="pl2-note">5事業合計 ¥4,512,105</p>
+          <p class="pl2-note">5事業合計 ¥4,971,587</p>
         </div>
         <div class="biz-stack">
           <i data-w="40" style="background:var(--c-g)"></i>
@@ -3043,11 +3045,11 @@
           <i data-w="5"  style="background:#e0b84a"></i>
         </div>
         <div class="biz-list">
-          <div class="biz-item" style="--bc:var(--c-g)"><div class="biz-pct">40<span>%</span></div><p class="biz-name">メディア運営</p><div class="biz-amt">¥1,804,841</div></div>
-          <div class="biz-item" style="--bc:var(--c-r)"><div class="biz-pct">25<span>%</span></div><p class="biz-name">動画編集・制作</p><div class="biz-amt">¥1,128,028</div></div>
-          <div class="biz-item" style="--bc:var(--c-b)"><div class="biz-pct">10<span>%</span></div><p class="biz-name">編集者向けコンサル</p><div class="biz-amt">¥451,210</div></div>
-          <div class="biz-item" style="--bc:var(--c-t)"><div class="biz-pct">20<span>%</span></div><p class="biz-name">YouTube・SNS運用代行</p><div class="biz-amt">¥902,421</div></div>
-          <div class="biz-item" style="--bc:#e0b84a"><div class="biz-pct">5<span>%</span></div><p class="biz-name">投資・資産運用 情報発信</p><div class="biz-amt">¥225,605</div></div>
+          <div class="biz-item" style="--bc:var(--c-g)"><div class="biz-pct">40<span>%</span></div><p class="biz-name">メディア運営</p><div class="biz-amt">¥1,988,634</div></div>
+          <div class="biz-item" style="--bc:var(--c-r)"><div class="biz-pct">25<span>%</span></div><p class="biz-name">動画編集・制作</p><div class="biz-amt">¥1,242,899</div></div>
+          <div class="biz-item" style="--bc:var(--c-b)"><div class="biz-pct">10<span>%</span></div><p class="biz-name">編集者向けコンサル</p><div class="biz-amt">¥497,158</div></div>
+          <div class="biz-item" style="--bc:var(--c-t)"><div class="biz-pct">20<span>%</span></div><p class="biz-name">YouTube・SNS運用代行</p><div class="biz-amt">¥994,317</div></div>
+          <div class="biz-item" style="--bc:#e0b84a"><div class="biz-pct">5<span>%</span></div><p class="biz-name">投資・資産運用 情報発信</p><div class="biz-amt">¥248,579</div></div>
         </div>
       </div>
     </div>
@@ -3119,6 +3121,603 @@
 
 
   <div class="section-divider"></div>
+
+  <!-- ════════════════ FINANCIAL REPORT（収支レポート）════════════════ -->
+  <section id="report">
+    <style>
+      #report {
+        padding: 120px 56px;
+        background: var(--black);
+        position: relative;
+        border-top: 1px solid var(--gray-2);
+        --rp-in: #d6d6d2;      /* 収入 */
+        --rp-out: var(--c-r);  /* 支出 */
+        --rp-pf: var(--c-g);   /* 営業利益 */
+        --rp-grid: #232323;
+        --rp-axis: #6a6a6a;
+      }
+      .rp-header { margin-bottom: 64px; }
+      .rp-header h2 {
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: clamp(40px, 5.5vw, 80px);
+        letter-spacing: 2px; line-height: 0.95; margin-bottom: 16px;
+      }
+      .rp-sub { font-size: 13px; color: var(--gray-light); letter-spacing: 1px; line-height: 1.9; }
+      .rp-sub small { display:block; color: var(--gray-3); font-size: 11px; margin-top: 6px; }
+
+      /* KPI */
+      .rp-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-bottom: 2px; }
+      .rp-kpi { background: var(--gray-1); padding: 32px 28px; }
+      .rp-kpi-label { font-size: 10px; letter-spacing: 4px; color: var(--gray-3); margin-bottom: 14px; }
+      .rp-kpi-num { font-family: 'Barlow', sans-serif; font-weight: 300; font-size: clamp(26px, 2.6vw, 38px); letter-spacing: 1px; color: var(--white); }
+      .rp-kpi-num span { font-size: 0.5em; color: var(--gray-light); margin-left: 4px; }
+      .rp-kpi-note { font-size: 11px; color: var(--gray-light); margin-top: 10px; letter-spacing: 0.5px; }
+      .rp-kpi .rp-dot { display:inline-block; width:8px; height:8px; border-radius:2px; margin-right:8px; vertical-align: 1px; }
+      .rp-bullet { position: relative; height: 6px; background: var(--gray-2); border-radius: 3px; margin-top: 16px; }
+      .rp-bullet i { position:absolute; left:0; top:0; bottom:0; width:0; border-radius:3px; background: var(--rp-pf); transition: width 1.4s cubic-bezier(.2,.7,.2,1); }
+      .rp-bullet b { position:absolute; top:-5px; bottom:-5px; width:2px; background: var(--white); }
+      .rp-badge { display:inline-flex; align-items:center; gap:6px; font-size: 10px; letter-spacing: 2px; padding: 4px 8px; border: 1px solid var(--rp-pf); color: var(--white); margin-top: 12px; }
+      .rp-badge::before { content:'✓'; color: var(--rp-pf); }
+
+      /* Chart cards */
+      .rp-grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 2px; }
+      .rp-card { background: var(--gray-1); padding: 36px 32px 28px; position: relative; min-width: 0; }
+      .rp-card.full { margin-top: 2px; }
+      .rp-card-head { display:flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+      .rp-title { font-size: 15px; letter-spacing: 1px; color: var(--white); font-weight: 500; }
+      .rp-title small { display:block; font-size: 10px; letter-spacing: 4px; color: var(--gray-3); margin-bottom: 8px; font-weight: 400; text-transform: uppercase; }
+      .rp-note { font-size: 12px; color: var(--gray-light); line-height: 1.7; max-width: 420px; }
+      .rp-note b { color: var(--white); font-weight: 500; }
+      .rp-legend { display:flex; flex-wrap: wrap; gap: 6px 18px; font-size: 11px; color: var(--gray-light); margin-bottom: 14px; }
+      .rp-legend span { display:inline-flex; align-items:center; gap: 8px; }
+      .rp-legend i { width: 10px; height: 10px; border-radius: 2px; display:inline-block; }
+      .rp-legend i.line { height: 2px; width: 16px; border-radius: 1px; }
+      .rp-legend i.dash { height: 0; width: 16px; border-top: 2px dashed var(--white); border-radius: 0; background: none !important; }
+      .rp-chart { width: 100%; position: relative; }
+      .rp-chart svg { display:block; width: 100%; height: auto; overflow: visible; }
+      .rp-chart text { font-family: 'Barlow', 'Noto Sans JP', sans-serif; }
+      .rp-foot { font-size: 10px; color: var(--gray-3); letter-spacing: 0.5px; margin-top: 12px; line-height: 1.7; }
+
+      /* bar grow animation */
+      .rp-chart .g-bar { transform: scaleY(0); transform-box: fill-box; transform-origin: 50% 100%; transition: transform 0.9s cubic-bezier(.2,.7,.2,1); }
+      .rp-chart .g-bar.neg { transform-origin: 50% 0%; }
+      .rp-chart .g-hbar { transform: scaleX(0); transform-box: fill-box; transform-origin: 0% 50%; transition: transform 0.9s cubic-bezier(.2,.7,.2,1); }
+      .rp-chart .g-hbar.neg { transform-origin: 100% 50%; }
+      .rp-chart .g-line { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); transition: stroke-dashoffset 1.6s ease 0.4s; }
+      .rp-chart .g-fade { opacity: 0; transition: opacity 0.6s ease 1s; }
+      .rp-chart .g-arc { transition: stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1); }
+      .rp-in .g-bar, .rp-in .g-hbar { transform: none; }
+      .rp-in .g-line { stroke-dashoffset: 0; }
+      .rp-in .g-fade { opacity: 1; }
+      .rp-chart .hit { fill: transparent; cursor: pointer; }
+      .rp-chart .hl { fill: rgba(255,255,255,0.04); opacity: 0; transition: opacity .15s; pointer-events: none; }
+      .rp-chart .hl.on { opacity: 1; }
+
+      /* Donut */
+      .rp-mix { display:grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center; }
+      .rp-mix-list { display:flex; flex-direction: column; gap: 2px; }
+      .rp-mix-row { display:grid; grid-template-columns: 10px 1fr auto auto; gap: 12px; align-items:center; padding: 10px 12px; background: var(--black); font-size: 12px; cursor: default; transition: background .2s; }
+      .rp-mix-row:hover, .rp-mix-row.on { background: #1f1f1f; }
+      .rp-mix-row i { width:10px; height:10px; border-radius: 2px; }
+      .rp-mix-row .n { color: var(--white); }
+      .rp-mix-row .p { color: var(--gray-light); font-family: 'Barlow', sans-serif; width: 40px; text-align: right; }
+      .rp-mix-row .a { color: var(--white); font-family: 'Barlow', sans-serif; letter-spacing: 0.5px; min-width: 96px; text-align: right; }
+
+      /* Tooltip */
+      .rp-tip { position: fixed; z-index: 9999; pointer-events: none; background: rgba(12,12,12,0.96); border: 1px solid #333; padding: 12px 14px; font-size: 12px; color: var(--white); min-width: 180px; opacity: 0; transform: translateY(4px); transition: opacity .15s, transform .15s; box-shadow: 0 12px 32px rgba(0,0,0,.5); }
+      .rp-tip.on { opacity: 1; transform: none; }
+      .rp-tip h5 { font-size: 11px; letter-spacing: 3px; color: var(--gray-light); font-weight: 400; margin-bottom: 8px; }
+      .rp-tip div { display:flex; justify-content: space-between; gap: 18px; line-height: 1.9; }
+      .rp-tip div span { color: var(--gray-light); display:inline-flex; align-items:center; gap: 6px; }
+      .rp-tip div span i { width: 8px; height: 8px; border-radius: 2px; display:inline-block; }
+      .rp-tip div b { font-family: 'Barlow', sans-serif; font-weight: 500; letter-spacing: .5px; }
+
+      /* Tables */
+      .rp-tables { margin-top: 2px; }
+      .rp-tables details { background: var(--gray-1); margin-top: 2px; }
+      .rp-tables summary { list-style: none; cursor: pointer; padding: 20px 32px; font-size: 13px; letter-spacing: 1px; color: var(--white); display:flex; justify-content: space-between; align-items:center; }
+      .rp-tables summary::-webkit-details-marker { display:none; }
+      .rp-tables summary::after { content: '+'; font-family: 'Barlow', sans-serif; font-size: 20px; color: var(--gray-light); transition: transform .3s; }
+      .rp-tables details[open] summary::after { transform: rotate(45deg); }
+      .rp-tables summary > span:first-child { flex: 1; }
+      .rp-tables summary small { color: var(--gray-3); font-size: 10px; letter-spacing: 3px; margin-right: 14px; }
+      .rp-tw { overflow-x: auto; padding: 0 32px 28px; -webkit-overflow-scrolling: touch; }
+      .rp-tw table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 560px; }
+      .rp-tw th, .rp-tw td { padding: 10px 12px; border-bottom: 1px solid var(--gray-2); text-align: right; white-space: nowrap; font-family: 'Barlow', 'Noto Sans JP', sans-serif; }
+      .rp-tw th { color: var(--gray-3); font-weight: 400; font-size: 10px; letter-spacing: 2px; }
+      .rp-tw td:first-child, .rp-tw th:first-child { text-align: left; }
+      .rp-tw td { color: var(--gray-light); }
+      .rp-tw tr.tot td { color: var(--white); border-top: 1px solid #444; font-weight: 500; }
+      .rp-tw tr.act td:first-child::after { content: '実績'; font-size: 9px; letter-spacing: 1px; margin-left: 6px; padding: 1px 4px; border: 1px solid var(--c-g); color: var(--c-g); }
+      .rp-tw .neg { color: var(--c-r); }
+      .rp-tw .pos { color: var(--c-g); }
+
+      @media (max-width: 900px) {
+        #report { padding: 80px 24px; }
+        .rp-kpis { grid-template-columns: 1fr 1fr; }
+        .rp-grid2 { grid-template-columns: 1fr; }
+        .rp-card { padding: 28px 20px 22px; }
+        .rp-mix { grid-template-columns: 1fr; }
+        .rp-mix .rp-chart { max-width: 220px; margin: 0 auto; }
+        .rp-tables summary { padding: 18px 20px; }
+        .rp-tw { padding: 0 20px 22px; }
+      }
+      @media (max-width: 480px) {
+        .rp-kpi { padding: 24px 18px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rp-chart .g-bar, .rp-chart .g-hbar, .rp-chart .g-line, .rp-chart .g-fade, .rp-chart .g-arc, .rp-bullet i { transition-duration: .01s !important; transition-delay: 0s !important; }
+      }
+    </style>
+
+    <div class="rp-header reveal">
+      <p class="section-label">Financial Report</p>
+      <h2>収支レポート</h2>
+      <p class="rp-sub">損益計算書 ／ 2026年1月〜11月　事業名：GRBT.（個人事業主）　単位：円
+        <small>1〜10月の月別収支は、四半期の合計を配分比で割り振った推計です。11月は実績値です。</small>
+      </p>
+    </div>
+
+    <!-- KPI -->
+    <div class="rp-kpis reveal" id="rp-kpis">
+      <div class="rp-kpi">
+        <p class="rp-kpi-label"><span class="rp-dot" style="background:var(--rp-in)"></span>売上高</p>
+        <div class="rp-kpi-num">¥4,971,587</div>
+        <p class="rp-kpi-note">売上高比 100.0%</p>
+      </div>
+      <div class="rp-kpi">
+        <p class="rp-kpi-label"><span class="rp-dot" style="background:var(--rp-out)"></span>経費合計</p>
+        <div class="rp-kpi-num">¥2,468,152</div>
+        <p class="rp-kpi-note">売上高比 49.6%</p>
+      </div>
+      <div class="rp-kpi">
+        <p class="rp-kpi-label"><span class="rp-dot" style="background:var(--rp-pf)"></span>営業利益</p>
+        <div class="rp-kpi-num">¥2,503,435</div>
+        <p class="rp-kpi-note">売上高比 50.4%</p>
+      </div>
+      <div class="rp-kpi">
+        <p class="rp-kpi-label">営業利益率</p>
+        <div class="rp-kpi-num">50.4<span>%</span></div>
+        <div class="rp-bullet" aria-label="目標50.0%に対し50.4%"><i data-w="50.4"></i><b style="left:50%"></b></div>
+        <p class="rp-kpi-note">目標 50.0% ／ 差 +0.4pt</p>
+        <span class="rp-badge">目標達成</span>
+      </div>
+    </div>
+
+    <!-- 月別収支 -->
+    <div class="rp-card full reveal">
+      <div class="rp-card-head">
+        <p class="rp-title"><small>Monthly P&amp;L</small>月別 収支の推移</p>
+        <p class="rp-note">8月と10月に大きく伸び、10月は経費を35%削減したことで営業利益が <b>¥563,994</b> と最大になりました。</p>
+      </div>
+      <div class="rp-legend">
+        <span><i style="background:var(--rp-in)"></i>収入</span>
+        <span><i style="background:var(--rp-out)"></i>支出</span>
+        <span><i class="line" style="background:var(--rp-pf)"></i>営業利益</span>
+      </div>
+      <div class="rp-chart" id="rp-monthly" role="img" aria-label="月別の収入・支出・営業利益のグラフ"></div>
+      <p class="rp-foot">※ 1〜10月は推計配分（照合：損益計算書との差 0円）。11月は実績。グラフにマウスを乗せる／タップすると金額が出ます。</p>
+    </div>
+
+    <div class="rp-grid2">
+      <!-- 四半期 利益率 -->
+      <div class="rp-card reveal">
+        <div class="rp-card-head">
+          <p class="rp-title"><small>Quarterly Margin</small>四半期別 利益率</p>
+        </div>
+        <div class="rp-legend">
+          <span><i style="background:var(--rp-pf)"></i>目標以上</span>
+          <span><i style="background:#555"></i>目標未満</span>
+          <span><i class="dash"></i>目標 50%</span>
+        </div>
+        <div class="rp-chart" id="rp-quarter" role="img" aria-label="四半期別の利益率のグラフ"></div>
+        <p class="rp-foot">Q1 30.1% から Q4 71.5% へ、四半期ごとに上昇しています。Q4は10〜11月の合計です。</p>
+      </div>
+
+      <!-- 推計 vs 実績 -->
+      <div class="rp-card reveal">
+        <div class="rp-card-head">
+          <p class="rp-title"><small>Estimate vs Actual</small>推計との差異率（実績売上）</p>
+        </div>
+        <div class="rp-legend">
+          <span><i style="background:var(--c-g)"></i>推計より多い</span>
+          <span><i style="background:var(--c-r)"></i>推計より少ない</span>
+        </div>
+        <div class="rp-chart" id="rp-variance" role="img" aria-label="月別の推計売上との差異率のグラフ"></div>
+        <p class="rp-foot">差はすべて ±6% 以内に収まっています。1〜10月の合計は推計・実績とも ¥4,512,105 で一致。</p>
+      </div>
+    </div>
+
+    <!-- 事業別 -->
+    <div class="rp-card full reveal">
+      <div class="rp-card-head">
+        <p class="rp-title"><small>Business Mix</small>事業別売上（5事業）</p>
+      </div>
+      <div class="rp-mix">
+        <div class="rp-chart" id="rp-donut" role="img" aria-label="事業別の売上構成のドーナツグラフ"></div>
+        <div class="rp-mix-list" id="rp-mix-list"></div>
+      </div>
+    </div>
+
+    <!-- 月別 × 事業別 -->
+    <div class="rp-card full reveal">
+      <div class="rp-card-head">
+        <p class="rp-title"><small>Monthly by Business</small>月別・事業別売上（実績売上ベース）</p>
+        <p class="rp-note">1月 ¥260,270 → 10月 ¥722,888 と <b>約2.8倍</b>に成長しました。</p>
+      </div>
+      <div class="rp-legend" id="rp-stack-legend"></div>
+      <div class="rp-chart" id="rp-stack" role="img" aria-label="月別・事業別の売上の積み上げグラフ"></div>
+      <p class="rp-foot">※ 各月の売上を事業別構成比（40・25・10・20・5%）で配分しています。</p>
+    </div>
+
+    <!-- 表 -->
+    <div class="rp-tables reveal" id="rp-tables"></div>
+
+    <div class="rp-tip" id="rp-tip"></div>
+
+    <script>
+    (function () {
+      const root = document.getElementById('report');
+      if (!root) return;
+      const css = getComputedStyle(root);
+      const C = {
+        in: '#d6d6d2', out: css.getPropertyValue('--c-r').trim() || '#e05c39', pf: css.getPropertyValue('--c-g').trim() || '#39e07a',
+        g: '#39e07a', r: '#e05c39', b: '#5ba8ff', t: '#c039e0', y: '#e0b84a',
+        grid: '#262626', axis: '#7a7a7a', text: '#b0b0b0', white: '#f5f5f3', surface: '#161616'
+      };
+      const yen = n => '¥' + Math.round(n).toLocaleString('ja-JP');
+      const man = n => (n / 10000).toFixed(n >= 1e6 ? 0 : 1).replace(/\.0$/, '') + '万';
+      const pct = (n, d = 1) => (n < 0 ? '(' : '') + Math.abs(n).toFixed(d) + '%' + (n < 0 ? ')' : '');
+
+      // ── データ（スプレッドシートより）──
+      const months = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月'];
+      const quarter = ['Q1','Q1','Q1','Q2','Q2','Q2','Q3','Q3','Q3','Q4','Q4'];
+      const ratio   = [6,7,8,9,9,10,10,14,11,16,null];
+      const costBase= [10,10,10,10.5,10.5,11,11,12,11.5,11,null];
+      const costRat = [10,10,10,10.5,10.5,11,11,12,11.5,7.2,null];
+      const inc  = [270726,315847,360968,406089,406089,451211,451211,631695,496332,721937,459482];
+      const exp  = [220896,220896,220896,231941,231941,242986,242986,265076,254031,157943,178560];
+      const est  = [270726,315847,360968,406089,406089,451211,451211,631695,496332,721937,null];
+      const act  = [260270,331163,352682,418583,387576,476931,426872,647197,487943,722888,459482];
+      const actualFrom = 10; // index 10 = 11月 は実績
+      const pf = inc.map((v, i) => v - exp[i]);
+      const Q = [
+        { q: 'Q1', s: '1〜3月',  i: 947541,  e: 662688 },
+        { q: 'Q2', s: '4〜6月',  i: 1263389, e: 706868 },
+        { q: 'Q3', s: '7〜9月',  i: 1579238, e: 762093 },
+        { q: 'Q4', s: '10〜11月', i: 1181419, e: 336503 }
+      ].map(o => ({ ...o, p: o.i - o.e, m: (o.i - o.e) / o.i * 100 }));
+      const biz = [
+        { n: 'メディア運営', k: 'g', share: 40 },
+        { n: '動画編集・制作', k: 'r', share: 25 },
+        { n: '動画編集者向けコンサルティング', k: 'b', share: 10 },
+        { n: 'YouTube・SNS 運用代行', k: 't', share: 20 },
+        { n: '投資・資産運用 情報発信', k: 'y', share: 5 }
+      ];
+      // 月別・事業別（スプレッドシートの値。11月は同じ構成比で配分）
+      const bizM = [
+        [104108,132465,141073,167433,155030,190772,170749,258879,195177,289155,183793],
+        [65068,82791,88171,104646,96894,119233,106718,161799,121986,180722,114871],
+        [26027,33116,35268,41858,38758,47693,42687,64720,48794,72289,45948],
+        [52054,66233,70536,83717,77515,95386,85374,129439,97589,144578,91896],
+        [13013,16558,17634,20929,19379,23847,21344,32360,24397,36144,22974]
+      ];
+      biz.forEach((b, i) => { b.amt = bizM[i].reduce((a, c) => a + c, 0); });
+      const TOTAL = 4971587;
+
+      // ── 共通：ツールチップ ──
+      const tip = document.getElementById('rp-tip');
+      function showTip(ev, title, rows) {
+        tip.innerHTML = '<h5>' + title + '</h5>' + rows.map(r =>
+          '<div><span>' + (r.c ? '<i style="background:' + r.c + '"></i>' : '') + r.l + '</span><b>' + r.v + '</b></div>').join('');
+        tip.classList.add('on');
+        moveTip(ev);
+      }
+      function moveTip(ev) {
+        const x = ev.clientX, y = ev.clientY, w = tip.offsetWidth, h = tip.offsetHeight;
+        let left = x + 16, top = y - h - 12;
+        if (left + w > window.innerWidth - 8) left = x - w - 16;
+        if (left < 8) left = 8;
+        if (top < 8) top = y + 18;
+        tip.style.left = left + 'px'; tip.style.top = top + 'px';
+      }
+      function hideTip() { tip.classList.remove('on'); }
+      window.addEventListener('scroll', hideTip, { passive: true });
+
+      const NS = 'http://www.w3.org/2000/svg';
+      function el(tag, attrs, parent) {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        if (parent) parent.appendChild(e);
+        return e;
+      }
+      function svgFor(box, W, H) {
+        box.innerHTML = '';
+        return el('svg', { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'xMidYMid meet' }, box);
+      }
+      // 上端だけ角丸の棒（4px）
+      function barPath(x, y, w, h, r = 4) {
+        if (h <= 0) return '';
+        r = Math.min(r, w / 2, h);
+        return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
+      }
+      function niceMax(v, steps = 4) {
+        const raw = v / steps, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+        const n = [1, 2, 2.5, 5, 10].find(s => s * mag >= raw) * mag;
+        return { max: n * steps, step: n };
+      }
+      function hoverCols(svg, n, x0, colW, top, h, onEnter) {
+        const hls = [];
+        for (let i = 0; i < n; i++) {
+          const hl = el('rect', { class: 'hl', x: x0 + colW * i, y: top, width: colW, height: h }, svg);
+          hls.push(hl);
+          const hit = el('rect', { class: 'hit', x: x0 + colW * i, y: top - 10, width: colW, height: h + 40 }, svg);
+          hit.addEventListener('pointerenter', ev => { hls.forEach(x => x.classList.remove('on')); hl.classList.add('on'); onEnter(ev, i); });
+          hit.addEventListener('pointermove', moveTip);
+          hit.addEventListener('pointerleave', () => { hl.classList.remove('on'); hideTip(); });
+          hit.addEventListener('click', ev => { hls.forEach(x => x.classList.remove('on')); hl.classList.add('on'); onEnter(ev, i); });
+        }
+      }
+
+      // ── 1. 月別 収支 ──
+      function drawMonthly() {
+        const box = document.getElementById('rp-monthly');
+        const mobile = box.clientWidth < 600;
+        const W = Math.max(box.clientWidth, 320), H = mobile ? 300 : 340;
+        const m = { l: mobile ? 40 : 56, r: 8, t: 24, b: 36 };
+        const svg = svgFor(box, W, H);
+        const pw = W - m.l - m.r, ph = H - m.t - m.b;
+        const { max, step } = niceMax(Math.max(...inc));
+        const y = v => m.t + ph - v / max * ph;
+        for (let v = 0; v <= max + 1; v += step) {
+          el('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? '#444' : C.grid, 'stroke-width': 1 }, svg);
+          const t = el('text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end', fill: C.axis, 'font-size': 10 }, svg);
+          t.textContent = v === 0 ? '0' : man(v);
+        }
+        const colW = pw / months.length;
+        const bw = Math.max(4, Math.min(18, colW * 0.28)), gap = 2;
+        months.forEach((mo, i) => {
+          const cx = m.l + colW * i + colW / 2;
+          el('path', { class: 'g-bar', d: barPath(cx - bw - gap / 2, y(inc[i]), bw, y(0) - y(inc[i])), fill: C.in, style: `transition-delay:${i * 50}ms` }, svg);
+          el('path', { class: 'g-bar', d: barPath(cx + gap / 2, y(exp[i]), bw, y(0) - y(exp[i])), fill: C.out, style: `transition-delay:${i * 50 + 80}ms` }, svg);
+          const t = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle', fill: i >= actualFrom ? C.white : C.text, 'font-size': mobile ? 9 : 11 }, svg);
+          t.textContent = mo;
+          if (i >= actualFrom) {
+            const a = el('text', { x: cx, y: H - m.b + 31, 'text-anchor': 'middle', fill: C.pf, 'font-size': 8, 'letter-spacing': 1 }, svg);
+            a.textContent = '実績';
+          }
+        });
+        // 推計と実績の境目
+        const bx = m.l + colW * actualFrom;
+        el('line', { x1: bx, x2: bx, y1: m.t - 8, y2: H - m.b, stroke: '#444', 'stroke-dasharray': '3 4' }, svg);
+        // 営業利益ライン
+        const pts = pf.map((v, i) => [m.l + colW * i + colW / 2, y(v)]);
+        const d = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('');
+        const line = el('path', { class: 'g-line', d, fill: 'none', stroke: C.pf, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+        line.style.setProperty('--len', line.getTotalLength ? line.getTotalLength() + 1 : 3000);
+        pts.forEach((p, i) => el('circle', { class: 'g-fade', cx: p[0], cy: p[1], r: i === 9 ? 5 : 4, fill: C.pf, stroke: C.surface, 'stroke-width': 2 }, svg));
+        // ピーク（10月）にだけラベル
+        const pk = el('text', { class: 'g-fade', x: pts[9][0], y: Math.min(y(inc[9]), pts[9][1]) - 10, 'text-anchor': 'middle', fill: C.white, 'font-size': 11 }, svg);
+        pk.textContent = yen(pf[9]);
+        hoverCols(svg, months.length, m.l, colW, m.t, ph, (ev, i) => showTip(ev, months[i] + '（' + quarter[i] + '）' + (i >= actualFrom ? '・実績' : '・推計'), [
+          { l: '収入', v: yen(inc[i]), c: C.in },
+          { l: '支出', v: yen(exp[i]), c: C.out },
+          { l: '営業利益', v: yen(pf[i]), c: C.pf },
+          { l: '利益率', v: pct(pf[i] / inc[i] * 100) }
+        ]));
+      }
+
+      // ── 2. 四半期 利益率 ──
+      function drawQuarter() {
+        const box = document.getElementById('rp-quarter');
+        const W = Math.max(box.clientWidth, 280), H = 260;
+        const m = { l: 36, r: 8, t: 24, b: 40 };
+        const svg = svgFor(box, W, H);
+        const pw = W - m.l - m.r, ph = H - m.t - m.b, max = 80;
+        const y = v => m.t + ph - v / max * ph;
+        for (let v = 0; v <= max; v += 20) {
+          el('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? '#444' : C.grid }, svg);
+          const t = el('text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end', fill: C.axis, 'font-size': 10 }, svg);
+          t.textContent = v + '%';
+        }
+        const colW = pw / Q.length, bw = Math.min(56, colW * 0.5);
+        Q.forEach((q, i) => {
+          const cx = m.l + colW * i + colW / 2, ok = q.m >= 50;
+          el('path', { class: 'g-bar', d: barPath(cx - bw / 2, y(q.m), bw, y(0) - y(q.m)), fill: ok ? C.pf : '#555', style: `transition-delay:${i * 120}ms` }, svg);
+          const clash = Math.abs(y(q.m) - 8 - y(50)) < 14;
+          const v = el('text', { class: 'g-fade', x: cx, y: clash ? y(q.m) + 18 : y(q.m) - 8, 'text-anchor': 'middle', fill: clash && q.m >= 50 ? '#080808' : C.white, 'font-size': 13 }, svg);
+          v.textContent = q.m.toFixed(1) + '%';
+          const t = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle', fill: C.text, 'font-size': 11 }, svg); t.textContent = q.q;
+          const s = el('text', { x: cx, y: H - m.b + 32, 'text-anchor': 'middle', fill: C.axis, 'font-size': 9 }, svg); s.textContent = q.s;
+        });
+        el('line', { x1: m.l, x2: W - m.r, y1: y(50), y2: y(50), stroke: C.white, 'stroke-width': 1.5, 'stroke-dasharray': '5 4', opacity: 0.8 }, svg);
+        hoverCols(svg, Q.length, m.l, colW, m.t, ph, (ev, i) => showTip(ev, Q[i].q + '（' + Q[i].s + '）', [
+          { l: '収入', v: yen(Q[i].i), c: C.in }, { l: '支出', v: yen(Q[i].e), c: C.out },
+          { l: '営業利益', v: yen(Q[i].p), c: C.pf }, { l: '利益率', v: pct(Q[i].m) }
+        ]));
+      }
+
+      // ── 3. 推計との差異率 ──
+      function drawVariance() {
+        const box = document.getElementById('rp-variance');
+        const W = Math.max(box.clientWidth, 280), H = 260;
+        const m = { l: 40, r: 8, t: 20, b: 28 };
+        const svg = svgFor(box, W, H);
+        const n = 10, pw = W - m.l - m.r, ph = H - m.t - m.b, lim = 8;
+        const v = act.slice(0, n).map((a, i) => (a - est[i]) / est[i] * 100);
+        const y = x => m.t + ph / 2 - x / lim * (ph / 2);
+        [-8, -4, 0, 4, 8].forEach(t => {
+          el('line', { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), stroke: t === 0 ? '#555' : C.grid }, svg);
+          const tx = el('text', { x: m.l - 8, y: y(t) + 4, 'text-anchor': 'end', fill: C.axis, 'font-size': 10 }, svg);
+          tx.textContent = (t > 0 ? '+' : '') + t + '%';
+        });
+        const colW = pw / n, bw = Math.min(22, colW * 0.5);
+        v.forEach((d, i) => {
+          const cx = m.l + colW * i + colW / 2, pos = d >= 0;
+          const y0 = y(0), y1 = y(d), top = Math.min(y0, y1), h = Math.abs(y1 - y0);
+          let path;
+          if (pos) path = barPath(cx - bw / 2, top, bw, h, 3);
+          else { const r = Math.min(3, h); path = `M${cx - bw / 2},${top}V${top + h - r}Q${cx - bw / 2},${top + h} ${cx - bw / 2 + r},${top + h}H${cx + bw / 2 - r}Q${cx + bw / 2},${top + h} ${cx + bw / 2},${top + h - r}V${top}Z`; }
+          el('path', { class: 'g-bar' + (pos ? '' : ' neg'), d: path, fill: pos ? C.g : C.r, style: `transition-delay:${i * 60}ms` }, svg);
+          const t = el('text', { x: cx, y: H - 6, 'text-anchor': 'middle', fill: C.text, 'font-size': 10 }, svg); t.textContent = months[i];
+        });
+        hoverCols(svg, n, m.l, colW, m.t, ph, (ev, i) => showTip(ev, months[i], [
+          { l: '推計売上', v: yen(est[i]) }, { l: '実績売上', v: yen(act[i]) },
+          { l: '差', v: (act[i] - est[i] < 0 ? '(' : '+') + yen(Math.abs(act[i] - est[i])).replace('¥', '¥') + (act[i] - est[i] < 0 ? ')' : '') , c: act[i] >= est[i] ? C.g : C.r },
+          { l: '差異率', v: (v[i] >= 0 ? '+' : '') + pct(v[i]) }
+        ]));
+      }
+
+      // ── 4. 事業別ドーナツ ──
+      function drawDonut() {
+        const box = document.getElementById('rp-donut');
+        const S = 220, R = 92, sw = 26, cx = S / 2, cy = S / 2;
+        const svg = svgFor(box, S, S);
+        const circ = 2 * Math.PI * R, gapLen = 2;
+        let off = 0;
+        const arcs = [];
+        biz.forEach((b, i) => {
+          const len = b.amt / TOTAL * circ;
+          const a = el('circle', { class: 'g-arc', cx, cy, r: R, fill: 'none', stroke: C[b.k], 'stroke-width': sw,
+            'stroke-dasharray': `${Math.max(len - gapLen, 0)} ${circ}`, 'stroke-dashoffset': circ, transform: `rotate(${-90 + off / circ * 360} ${cx} ${cy})` }, svg);
+          a.dataset.final = 0;
+          a.style.transitionDelay = (i * 120) + 'ms';
+          a.style.cursor = 'pointer';
+          arcs.push(a);
+          off += len;
+          const enter = ev => { setOn(i); showTip(ev, b.n, [{ l: '売上', v: yen(b.amt), c: C[b.k] }, { l: '構成比', v: b.share + '.0%' }]); };
+          a.addEventListener('pointerenter', enter); a.addEventListener('click', enter);
+          a.addEventListener('pointermove', moveTip);
+          a.addEventListener('pointerleave', () => { setOn(-1); hideTip(); });
+        });
+        const t1 = el('text', { x: cx, y: cy - 4, 'text-anchor': 'middle', fill: C.axis, 'font-size': 10, 'letter-spacing': 3 }, svg); t1.textContent = '合計';
+        const t2 = el('text', { x: cx, y: cy + 20, 'text-anchor': 'middle', fill: C.white, 'font-size': 20 }, svg); t2.textContent = man(TOTAL) ;
+        box._arcs = arcs;
+        // 一覧
+        const list = document.getElementById('rp-mix-list');
+        list.innerHTML = biz.map((b, i) => `<div class="rp-mix-row" data-i="${i}"><i style="background:${C[b.k]}"></i><span class="n">${b.n}</span><span class="p">${b.share}%</span><span class="a">${yen(b.amt)}</span></div>`).join('')
+          + `<div class="rp-mix-row" style="background:transparent"><i></i><span class="n" style="color:var(--gray-3)">合計（照合 OK・差 0円）</span><span class="p">100%</span><span class="a">${yen(TOTAL)}</span></div>`;
+        list.querySelectorAll('[data-i]').forEach(r => {
+          r.addEventListener('mouseenter', () => setOn(+r.dataset.i));
+          r.addEventListener('mouseleave', () => setOn(-1));
+        });
+        function setOn(k) {
+          arcs.forEach((a, i) => { a.style.opacity = k < 0 || k === i ? 1 : 0.25; });
+          list.querySelectorAll('[data-i]').forEach(r => r.classList.toggle('on', +r.dataset.i === k));
+        }
+      }
+
+      // ── 5. 月別・事業別 積み上げ ──
+      function drawStack() {
+        const box = document.getElementById('rp-stack');
+        const mobile = box.clientWidth < 600;
+        const W = Math.max(box.clientWidth, 320), H = mobile ? 300 : 340;
+        const m = { l: mobile ? 40 : 56, r: 8, t: 28, b: 30 };
+        const svg = svgFor(box, W, H);
+        const pw = W - m.l - m.r, ph = H - m.t - m.b;
+        const { max, step } = niceMax(Math.max(...act));
+        const y = v => m.t + ph - v / max * ph;
+        for (let v = 0; v <= max + 1; v += step) {
+          el('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? '#444' : C.grid }, svg);
+          const t = el('text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end', fill: C.axis, 'font-size': 10 }, svg);
+          t.textContent = v === 0 ? '0' : man(v);
+        }
+        const colW = pw / months.length, bw = Math.min(36, colW * 0.6);
+        months.forEach((mo, i) => {
+          const cx = m.l + colW * i + colW / 2;
+          const g = el('g', { class: 'g-bar', style: `transition-delay:${i * 60}ms` }, svg);
+          let acc = 0;
+          biz.forEach((b, k) => {
+            const v = bizM[k][i];
+            const y1 = y(acc + v), y0 = y(acc);
+            const h = Math.max(0, y0 - y1 - (k < biz.length - 1 ? 2 : 0)); // 2pxの隙間
+            if (k === biz.length - 1) el('path', { d: barPath(cx - bw / 2, y1, bw, y0 - y1), fill: C[b.k] }, g);
+            else el('rect', { x: cx - bw / 2, y: y1 + 2, width: bw, height: h, fill: C[b.k] }, g);
+            acc += v;
+          });
+          const t = el('text', { x: cx, y: H - m.b + 18, 'text-anchor': 'middle', fill: i >= actualFrom ? C.white : C.text, 'font-size': mobile ? 9 : 11 }, svg); t.textContent = mo;
+          if (i === 0 || i === 9) {
+            const lb = el('text', { class: 'g-fade', x: cx, y: y(act[i]) - 8, 'text-anchor': 'middle', fill: C.white, 'font-size': 11 }, svg);
+            lb.textContent = man(act[i]);
+          }
+        });
+        hoverCols(svg, months.length, m.l, colW, m.t, ph, (ev, i) => showTip(ev, months[i] + '（' + quarter[i] + '）', [
+          ...biz.map((b, k) => ({ l: b.n.replace('動画編集者向けコンサルティング', '編集者向けコンサル'), v: yen(bizM[k][i]), c: C[b.k] })).reverse(),
+          { l: '合計', v: yen(act[i]) }
+        ]));
+        document.getElementById('rp-stack-legend').innerHTML = biz.map(b => `<span><i style="background:${C[b.k]}"></i>${b.n}</span>`).join('');
+      }
+
+      // ── 6. 表 ──
+      function buildTables() {
+        const f = n => n == null ? '—' : Math.round(n).toLocaleString('ja-JP');
+        const sg = n => n < 0 ? `<span class="neg">(${Math.abs(Math.round(n)).toLocaleString('ja-JP')})</span>` : Math.round(n).toLocaleString('ja-JP');
+        const pp = n => n < 0 ? `<span class="neg">(${Math.abs(n).toFixed(1)}%)</span>` : n.toFixed(1) + '%';
+        const sum = a => a.reduce((x, y) => x + (y || 0), 0);
+        const t = [];
+        t.push(['損益計算書', 'P/L', `<table><tr><th>項目</th><th>金額（円）</th><th>売上高比</th></tr>
+          <tr><td>売上高</td><td>4,971,587</td><td>100.0%</td></tr>
+          <tr><td>経費合計</td><td>2,468,152</td><td>49.6%</td></tr>
+          <tr class="tot"><td>営業利益</td><td>2,503,435</td><td>50.4%</td></tr>
+          <tr><td>営業利益率</td><td>50.4%</td><td></td></tr>
+          <tr><td>目標営業利益率</td><td>50.0%</td><td></td></tr>
+          <tr><td>目標との差（pt）</td><td class="pos">+0.4</td><td></td></tr></table>`]);
+        t.push(['四半期別 収支', 'Quarterly', `<table><tr><th>四半期</th><th>収入（円）</th><th>支出（円）</th><th>営業利益（円）</th><th>利益率</th></tr>
+          ${Q.map(q => `<tr><td>${q.q}（${q.s}）</td><td>${f(q.i)}</td><td>${f(q.e)}</td><td>${f(q.p)}</td><td>${q.m.toFixed(1)}%</td></tr>`).join('')}
+          <tr class="tot"><td>合計</td><td>4,971,587</td><td>2,468,152</td><td>2,503,435</td><td>50.4%</td></tr></table>`]);
+        t.push(['月別配分', '10月の経費削減率 35%', `<table><tr><th>月</th><th>四半期</th><th>売上配分比</th><th>経費基準比</th><th>経費配分比</th><th>収入（円）</th><th>支出（円）</th><th>営業利益（円）</th></tr>
+          ${months.map((mo, i) => `<tr class="${i >= actualFrom ? 'act' : ''}"><td>${mo}</td><td>${quarter[i]}</td><td>${ratio[i] == null ? '—' : ratio[i].toFixed(1)}</td><td>${costBase[i] == null ? '—' : costBase[i].toFixed(1)}</td><td>${costRat[i] == null ? '—' : costRat[i].toFixed(1)}</td><td>${f(inc[i])}</td><td>${f(exp[i])}</td><td>${f(pf[i])}</td></tr>`).join('')}
+          <tr class="tot"><td>合計</td><td></td><td>100.0</td><td>107.5</td><td>103.7</td><td>${f(sum(inc))}</td><td>${f(sum(exp))}</td><td>${f(sum(pf))}</td></tr></table>
+          <p class="rp-foot">配分比は1〜10月の推計に使った値です。10月の経費配分比は、基準比から35%減らしています。照合（損益計算書との差）：0円</p>`]);
+        t.push(['月別実績売上', 'Actual vs Estimate', `<table><tr><th>月</th><th>四半期</th><th>売上配分比</th><th>推計売上（円）</th><th>実績売上（円）</th><th>推計との差（円）</th><th>差異率</th><th>構成比</th></tr>
+          ${months.map((mo, i) => { const d = est[i] == null ? null : act[i] - est[i];
+            return `<tr class="${i >= actualFrom ? 'act' : ''}"><td>${mo}</td><td>${quarter[i]}</td><td>${ratio[i] == null ? '—' : ratio[i].toFixed(1)}</td><td>${f(est[i])}</td><td>${f(act[i])}</td><td>${d == null ? '—' : sg(d)}</td><td>${d == null ? '—' : pp(d / est[i] * 100)}</td><td>${(act[i] / TOTAL * 100).toFixed(1)}%</td></tr>`; }).join('')}
+          <tr class="tot"><td>合計</td><td></td><td></td><td>${f(sum(est))}</td><td>${f(sum(act))}</td><td>—</td><td>—</td><td>100.0%</td></tr></table>
+          <p class="rp-foot">推計売上・差異は1〜10月のみ（11月は実績のみ）。構成比は1〜11月の合計に対する割合です。</p>`]);
+        t.push(['月別・事業別売上', 'By Business', `<table><tr><th>月</th><th>実績売上</th>${biz.map(b => `<th>${b.n}</th>`).join('')}</tr>
+          ${months.map((mo, i) => `<tr class="${i >= actualFrom ? 'act' : ''}"><td>${mo}</td><td>${f(act[i])}</td>${biz.map((b, k) => `<td>${f(bizM[k][i])}</td>`).join('')}</tr>`).join('')}
+          <tr class="tot"><td>合計</td><td>${f(sum(act))}</td>${biz.map(b => `<td>${f(b.amt)}</td>`).join('')}</tr>
+          <tr><td>構成比</td><td></td>${biz.map(b => `<td>${b.share}.0%</td>`).join('')}</tr></table>`]);
+        document.getElementById('rp-tables').innerHTML = t.map(([title, sub, html]) =>
+          `<details><summary><span>${title}</span><span><small>${sub}</small></span></summary><div class="rp-tw">${html}</div></details>`).join('');
+      }
+
+      function drawAll() { drawMonthly(); drawQuarter(); drawVariance(); drawStack(); }
+      drawAll(); drawDonut(); buildTables();
+
+      // 画面に入ったらアニメーション
+      const io = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('rp-in');
+        if (e.target.id === 'rp-donut') e.target._arcs.forEach(a => a.setAttribute('stroke-dashoffset', 0));
+        io.unobserve(e.target);
+      }), { threshold: 0.25 });
+      ['rp-monthly', 'rp-quarter', 'rp-variance', 'rp-donut', 'rp-stack'].forEach(id => io.observe(document.getElementById(id)));
+      const kio = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return;
+        e.target.querySelectorAll('.rp-bullet i').forEach(i => i.style.width = i.dataset.w + '%');
+        kio.unobserve(e.target);
+      }), { threshold: 0.3 });
+      kio.observe(document.getElementById('rp-kpis'));
+
+      // 画面幅が変わったら描き直す
+      let rt, lastW = window.innerWidth;
+      window.addEventListener('resize', () => {
+        if (Math.abs(window.innerWidth - lastW) < 2) return;
+        lastW = window.innerWidth;
+        clearTimeout(rt);
+        rt = setTimeout(() => {
+          drawAll();
+          ['rp-monthly', 'rp-quarter', 'rp-variance', 'rp-stack'].forEach(id => {
+            const b = document.getElementById(id);
+            if (b.classList.contains('rp-in')) { b.classList.remove('rp-in'); void b.offsetWidth; b.classList.add('rp-in'); }
+          });
+        }, 200);
+      });
+    })();
+    </script>
+  </section>
+
 
   <!-- COLLECTION -->
   <section id="collection">
@@ -3404,8 +4003,8 @@
           const marginNum = document.getElementById('margin-num');
           if (fill) {
             setTimeout(() => {
-              // 営業利益率 = 営業利益 2,222,513 ÷ 売上高 4,512,105 ≒ 49.2%
-              const MARGIN = 49.2;
+              // 営業利益率 = 営業利益 2,503,435 ÷ 売上高 4,971,587 ≒ 50.4%
+              const MARGIN = 50.4;
               fill.style.width = MARGIN + '%';
               let m = 0;
               const mt = setInterval(() => {
